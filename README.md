@@ -37,3 +37,4 @@ streamlit run streamlit_app.py
 Notes:
 - The backend uses Cohere for both embeddings (embed-multilingual-v3) and LLM (Command-R+). Ensure your Cohere plan supports the chosen models.
 - Adjust COHERE_LLM name in backend/app/config.py if Cohere model names differ.
+"# weavieatdatabase" 
